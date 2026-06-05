@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env.local
+hardhat/.env.local
+hardhat/node_modules/
+hardhat/artifacts/
+hardhat/cache/
+hardhat/typechain-types/
+.DS_Store

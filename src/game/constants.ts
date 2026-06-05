@@ -1,0 +1,9 @@
+export const CANVAS_WIDTH = 800;
+export const CANVAS_HEIGHT = 400;
+export const GRAVITY = 0.65;
+export const JUMP_FORCE = -11.5;
+export const INITIAL_SCROLL_SPEED = 4;
+export const SCROLL_ACCEL_PER_300 = 0.15;
+export const PLAYER_START_X = 150;
+export const PLAYER_SIZE = 30;
+export const GROUND_Y = CANVAS_HEIGHT - 40; // Default ground level if no platform
