@@ -11,7 +11,7 @@
 
 ## 🕹️ Play Now
 
-**🌐 Live App:** [arcrunner.vercel.app](https://arcrunner.vercel.app)
+**🌐 Live App:** [arcrunner.vercel.app](https://arcrunner-a-super-mario-game-on-arc.vercel.app/)
 
 Connect your EVM wallet → switch to Arc Testnet → start running!
 
@@ -255,12 +255,6 @@ git commit -m "add your feature"
 git push origin feature/your-feature
 # open a Pull Request
 ```
-
----
-
-## 📄 License
-
-MIT — do whatever you want with it.
 
 ---
 
